@@ -1,0 +1,26 @@
+name: Scheduler Keepalive
+
+on:
+  schedule:
+    # 毎月1日 12:15 JST
+    - cron: "15 3 1 * *"
+
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Keep scheduler alive
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow enable scheduler.yml --repo "$GITHUB_REPOSITORY"
+
+          gh workflow enable keepalive.yml --repo "$GITHUB_REPOSITORY"
+
+          echo "Keepalive completed successfully!"
