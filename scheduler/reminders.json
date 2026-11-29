@@ -48,6 +48,30 @@
       },
       "mention": "<@714805032062550067>",
       "message": "📝 キャプション作成依頼\n\n今月投稿予定のサウンドのキャプション作成をお願いいたします！"
+    },
+    {
+      "id": "sound-post-request-staff",
+      "enabled": true,
+      "destination": "staff",
+      "schedule": {
+        "type": "monthly",
+        "day": 20,
+        "time": "19:15"
+      },
+      "mention": "<@422070696735277058>",
+      "message": "🎶 音源投稿依頼\n\n今月投稿予定のサウンドの投稿をお願いいたします！\nやれやれやれやれ"
+    },
+    {
+      "id": "thumbnail-check-staff",
+      "enabled": true,
+      "destination": "staff",
+      "schedule": {
+        "type": "monthly",
+        "day": 14,
+        "time": "19:15"
+      },
+      "mention": "<@817013721209110569>",
+      "message": "🎨 サムネイル作成依頼\n\nサウンドのサムネイル作成依頼をお願いいたします！"
     }
   ]
 }
