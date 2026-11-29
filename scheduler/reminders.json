@@ -31,7 +31,7 @@
       "destination": "staff",
       "schedule": {
         "type": "monthly",
-        "day": 29,
+        "day": 28,
         "time": "19:15"
       },
       "mention": "<@&1379023911747977247>",
