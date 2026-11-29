@@ -36,6 +36,18 @@
       },
       "mention": "<@&1379023911747977247>",
       "message": "📋 点呼確認\n\n点呼の回答状況をご確認ください！"
+    },
+    {
+      "id": "caption-request-staff",
+      "enabled": true,
+      "destination": "staff",
+      "schedule": {
+        "type": "monthly",
+        "day": 10,
+        "time": "19:15"
+      },
+      "mention": "<@714805032062550067>",
+      "message": "📝 キャプション作成依頼\n\n今月投稿予定のサウンドのキャプション作成をお願いいたします！"
     }
   ]
 }
