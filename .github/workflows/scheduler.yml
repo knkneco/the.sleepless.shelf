@@ -6,13 +6,13 @@ on:
 
   # GitHub Actions の cron は UTC
   # 10:15 UTC = 19:15 JST
-  # 毎月25日・29日の19:15ごろに実行
+  # 毎月25日・28日の19:15ごろに実行
   schedule:
     - cron: "15 10 10 * *"
     - cron: "15 10 14 * *"
     - cron: "15 10 20 * *"
     - cron: "15 10 25 * *"
-    - cron: "15 10 29 * *"
+    - cron: "15 10 28 * *"
 
 jobs:
   reminder:
